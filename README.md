@@ -11,7 +11,7 @@ I build AI systems end to end and prove what makes them better. At SAP I built a
 
 **Available full-time from May 2027.** Based in Germany, open to Zurich, Munich and Singapore.
 
-[LinkedIn](https://www.linkedin.com/in/Bastiandupre) · [E-mail](mailto:bastian.dupe@gmx.de)
+[LinkedIn](https://www.linkedin.com/in/Bastiandupre) · [E-mail](mailto:bastian.dupre@gmx.de)
 
 
 ### Impact
