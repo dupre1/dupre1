@@ -7,7 +7,7 @@
 
 ### Machine learning engineer for LLM agents, RAG and evaluation
 
-I build AI systems end to end and prove what makes them better. At SAP I built a RAG assistant that drafts answers to customer support requests, agentic workflows in LangGraph, and the evaluation behind both. My master's thesis there tells a team whether a weak model needs a better model or better data, before anyone pays for more training.
+I build AI systems end to end and prove what makes them better. My master's thesis at SAP tells a team whether a weak model needs a better model or better data, before anyone pays for more training.
 
 **Available full-time from May 2027.** Based in Germany, open to Zurich, Munich and Singapore.
 
